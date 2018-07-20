@@ -55,9 +55,4 @@ The SPI installer will do everything by itself. You will only be asked for your 
 
 Use Port `5537`
 
--- If You Want To Create Proxy Without Auth Then Add `-np` after spi --
-
-Ubuntu Example:
- `wget https://raw.githubusercontent.com/MrFrazSultan/SquidProxyScript/master/spi-np && bash spi-np -ubuntu && rm spi-np`
-
 Originally Posted By [Hidden Refuge](https://github.com/hidden-refuge/spi/)
