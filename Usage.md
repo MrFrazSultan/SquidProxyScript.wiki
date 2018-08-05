@@ -53,6 +53,6 @@ Run the following one line command to download the SPI installer file to your Fe
 
 The SPI installer will do everything by itself. You will only be asked for your desired username and password for the first authorized proxy user.
 
-Use Port `5537`
+Use Port `80`
 
 Originally Posted By [Hidden Refuge](https://github.com/hidden-refuge/spi/)
