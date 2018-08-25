@@ -45,6 +45,10 @@ Run the following one line command to download the SPI installer file to your Ub
 
 `wget https://raw.githubusercontent.com/MrFrazSultan/SquidProxyScript/master/spi && bash spi -ubuntu && rm spi`
 
+To Uninstall
+
+`apt-get remove apache2-utils squid3 -y`
+
 ###Fedora
 
 Run the following one line command to download the SPI installer file to your Fedora server, execute it and let it install and configure Squid (after that the SPI installer file will be removed from your server):
